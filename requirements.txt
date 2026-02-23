@@ -1,0 +1,17 @@
+streamlit>=1.49.0
+google-generativeai
+opencv-python-headless
+beautifulsoup4
+requests
+rembg
+Pillow
+PyPDF2
+PyMuPDF
+pdf2image
+pdf2docx
+docx2pdf
+pdfplumber
+moviepy
+pydub
+pandas
+openpyxl
